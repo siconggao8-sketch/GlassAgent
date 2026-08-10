@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "amap": {
+      "url": "https://mcp.amap.com/mcp?key=你的高德Web服务Key",
+      "comment": "高德地图 MCP — 地理编码/逆地理/路径规划/POI搜索/天气/导航"
+    },
+    "fetch": {
+      "command": "uvx",
+      "args": ["mcp-server-fetch"],
+      "comment": "网页抓取 MCP Server (stdio)"
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/mcp-server-filesystem", "."],
+      "comment": "文件系统 MCP Server (stdio)"
+    }
+  }
+}
